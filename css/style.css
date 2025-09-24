@@ -1,0 +1,80 @@
+header{
+    background-color: rgb(104, 1, 1);
+    padding: 20px;
+    display: flex;
+    border-radius: 5px;
+    align-items: start;
+}
+span{
+    color: goldenrod;
+}
+h1{
+    font-family: LucidaSans;
+    color: goldenrod;
+}
+h3{
+    color: goldenrod;
+}
+.area-da-logo{
+    gap: 15px;
+    align-items: center;
+    display: block;
+}
+.area-da-logo img{
+    width: 80px;
+    height: auto;
+    border-radius: 5px;
+}
+.marca{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    font-weight: bold;
+}
+nav{
+    display:flex;
+    gap: 100px;
+    margin: 50px;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+}
+nav a{
+    color: goldenrod;
+
+}
+.conceito {
+    margin: 40px auto;
+    pad: 20px;
+    
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(159, 4, 4, 0.796);
+}
+.lista-diferencial {
+    margin: 40px auto;
+    pad: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(159, 4, 4, 0.796);
+}
+table {
+    border-collapse: collapse;
+    border: 2px solid;
+    background-color: rgb(65, 2, 2);
+    align-items: center;
+}
+body{
+    background-color: lightgray;
+}
+p {
+    color: gray;
+}
+li{
+    color: gray;
+}
+.lista-horario li{
+    color: black;
+    text-align: center;
+}
+.lista-passo-a-passo li{
+    color: black;
+}
